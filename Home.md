@@ -5,10 +5,10 @@ There's not much you can learn from this in the way of Java. It's pretty basic. 
 Thanks to the FTA who helped us cobble this together.
 
 # Controls
-LJoystick - move
-RJoystick, vertical - lift/descend arms
-L**bumper** - succ
-R**bumper** - shoot
+- LJoystick - move
+- RJoystick, vertical - lift/descend arms
+- L**bumper** - succ
+- R**bumper** - shoot
 
 # Notes for future uses, whatever they may be
 - Auton is literally just driving with the camera.
